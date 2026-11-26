@@ -127,7 +127,7 @@ The application uses the trained PyTorch model to make predictions on user-drawn
 
 Try the Handwritten Digit Classifier directly in your browser:
 
-**Coming soon — deployment in progress.**
+https://handwritten-digit-classifier-ai.streamlit.app/
 
 No installation required. Simply open the app, draw a digit, and see the model's prediction.
 
