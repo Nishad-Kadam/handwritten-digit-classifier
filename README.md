@@ -25,6 +25,43 @@ It also includes an interactive web application built with Streamlit, allowing u
 - **Streamlit** – Interactive web application
 
 
+## Installation and Usage
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Nishad-Kadam/handwritten-digit-classifier.git
+cd handwritten-digit-classifier
+```
+
+### 2. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate the environment
+
+**Windows:**
+```cmd
+venv\Scripts\activate
+```
+
+### 4. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the application
+
+```bash
+streamlit run app/app.py
+```
+
+The application will open in your browser.
+
+
 ## Dataset
 
 This project uses the **MNIST handwritten digits dataset**.
